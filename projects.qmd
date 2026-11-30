@@ -23,6 +23,6 @@ Preprocessed more than 50,000 observations with 8% missing data. Compared imputa
 
 Co-authored a research paper investigating how the COVID-19 pandemic affected retail employment, wages, and population trends across U.S. states from 2018 to 2022. Using data from the BLS, FRED, and U.S. Census Bureau, we conducted a comparative analysis of Idaho, Mississippi, and Hawaii, identifying significant regional differences in labor market recovery. Our findings highlighted how rising wages do not necessarily correspond to employment growth, emphasizing the complexities of post-pandemic economic recovery.
 
-[Read Full Research Paper](assets/Retail_Trade_Employment_Research.pdf){.btn .btn-primary .btn-sm target="_blank"}
+[Read Full Research Paper](assets/BLS_Paper_Sayyida_Ayushi_Aashima.pdf){.btn .btn-primary .btn-sm target="_blank"}
 
 
