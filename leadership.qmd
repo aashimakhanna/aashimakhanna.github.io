@@ -6,7 +6,7 @@ title: "Leadership & Skills"
 
 **Internal Vice President | Jan 2026 – Present**
 
-As Internal Vice President of AWS Cloud Club at UCLA, I focus on building a vibrant technology community that connects students with emerging research, industry developments, and hands-on learning opportunities. Through collaborations with AWS, student organizations, and industry professionals, I work to bridge the gap between academic knowledge and real-world applications of cloud computing and AI.
+As Internal Vice President of AWS Cloud Club at UCLA, I focus on building a vibrant technology community that connects students with  emerging research, industry developments, and hands-on learning opportunities. Through collaborations with AWS, student organizations, and industry experts, I work to bridge the gap between theoretical learning and real-world applications of cloud computing and AI.
 
 I have helped expand the club's reach through strategic partnerships, technical workshops, and flagship events, contributing to a 55% increase in event attendance. Beyond community building, I have also contributed to technical initiatives, including designing the frontend and supporting cloud deployment of an AI-powered study planner developed during a hackathon.
 
@@ -23,7 +23,7 @@ I began as a **Data Science Intern**, working on a Starbucks expansion predictio
 
 As a **Data Scientist**, I worked on marketing analytics for a furniture manufacturing company and explored reinforcement learning for portfolio optimization, implementing Q-Learning, Deep Q-Networks, and Proximal Policy Optimization to evaluate investment strategies.
 
-I later became a **Client Project Lead**, overseeing projects for a LA-based furniture company and a disability services platform. I coordinated teams, managed client communication, and translated business challenges into analytical strategies. For the furniture company, our recommendations and A/B testing contributed to a 10% increase in ROI.
+I later became a **Client Project Lead**, overseeing projects for the same LA-based furniture company as before and a disability services platform. I coordinated teams, managed client communication, and translated business challenges into analytical strategies. For the furniture company, our recommendations and A/B testing contributed to a 10% increase in ROI.
 
 ## Technical skills
 
