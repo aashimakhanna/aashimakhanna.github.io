@@ -319,3 +319,25 @@ h2 a:hover::after {
     justify-self: center;
   }
 }
+
+/* Reduce spacing between homepage sections */
+
+.hero {
+  padding-bottom: 0.5rem;
+}
+
+.content-wrap {
+  padding-top: 0.5;
+}
+
+.hero + .content-wrap {
+  margin-top: 0;
+}
+
+.content-wrap h2:first-child {
+  margin-top: 0.5rem;
+}
+
+.hero-text p:last-child {
+  margin-bottom: 0;
+}
