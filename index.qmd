@@ -37,14 +37,11 @@ I'm passionate about exploring the role of data across multidisciplinary fields,
 
 ## Education & Skills
 
-
-## Education
-
 **University of California, Los Angeles** · September 2023 – June 2027
 
-- B.S. Statistics and Data Science; B.A. Economics
-- Dean's Honor List: Winter 2024, Fall 2024, Winter 2025
-- Coursework: Linear Algebra, Design and Analysis of Experiments, Statistical Models and Data Mining, Computation and Optimization for Statistics, Monte Carlo Methods, Probability and Statistics, Monetary Policy, Econometrics
+- **B.S. Statistics and Data Science; B.A. Economics**
+- **Dean's Honor List**: Winter 2024, Fall 2024, Winter 2025
+- **Coursework**: Linear Algebra, Design and Analysis of Experiments, Statistical Models and Data Mining, Computation and Optimization for Statistics, Monte Carlo Methods, Probability and Statistics, Monetary Policy, Econometrics
 
 **Technical Skills:** Python, R, SQL, JavaScript, HTML/CSS, PyTorch, Tableau, AWS, Power BI, Git, Jupyter Notebook, LaTeX
 
